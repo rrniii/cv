@@ -5,5 +5,6 @@ tex: generated/tex/research_culture
 
 ## Research Culture and Team Development
 
--  | **Multidisciplinary leadership**: leads an NCAS team spanning instrument operations, engineering, data science and meteorology. Integrates logistics, safety, data flow and validation into scientific planning for complex deployments.
--  | **Developing researchers into leaders**: supported Heather Guy and Sarah Barr through doctoral research and progression to Research Fellow roles; both now share GAMB2LE scientific leadership. Mentored Lindsay Rhodes (formerly Bennett) into a senior role responsible for radar operations, data and partnerships.
+-  | **Multidisciplinary leadership.** Leads NCAS engineers, instrument scientists, data scientists and meteorologists. For rainfall studies, instrument specialists calibrate the radars and data scientists check rainfall estimates against gauges. Hydrologists then use these estimates to simulate river flows and compare them with measured flows.
+-  | **Doctoral mentoring.** When field campaigns were disrupted, helped students redesign projects around archived radar observations and bring forward their methods and uncertainty analyses.
+-  | **Career development.** Supported Heather Guy and Sarah Barr from doctoral research to research fellowships. They now co-lead GAMB2LE. Mentored Lindsay Rhodes (formerly Bennett) through promotion to a role leading radar operations, data and partnerships.

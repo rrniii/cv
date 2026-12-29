@@ -3,7 +3,8 @@ type: dated
 tex: generated/tex/one_page/researchers
 -->
 
-## Researcher Development and Recognition
+## Teaching, Researcher Development and Recognition
 
--  | Leads an NCAS team spanning operations, engineering, data science and meteorology. Mentored Heather Guy and Sarah Barr from PhD research to Research Fellow roles; both now share GAMB2LE scientific leadership.
-- 2024 | **NCAS Atmospheric Star Award** for scientific rigour, innovative problem-solving, mentorship and positive fieldwork leadership.
+-  | Initiated the first curriculum redesign of the Climate and Atmospheric Science MRes. Students build and deploy weather stations, check their measurements and defend their findings.
+-  | Leads NCAS engineers and scientists who calibrate radars and test rainfall estimates against gauges. Former doctoral researchers Heather Guy and Sarah Barr now co-lead GAMB2LE.
+- 2024, 2026 | **NCAS Atmospheric Stars Awards** for field leadership and the GAMB2LE team's solar-powered observatory.

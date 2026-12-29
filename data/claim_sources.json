@@ -2,12 +2,15 @@
   "checked_at": "2026-10-11",
   "records": [
     {
-      "claim": "SnøTroll NERC UK award 2026--2028, £432,116, Principal Investigator",
-      "status": "added",
+      "claim": "SnøTroll, NERC and NSF combined awards, £865,899 at the proposal exchange rate",
+      "status": "updated",
       "grant_reference": "UKRI4313",
-      "source": "https://gtr.ukri.org/projects?ref=UKRI4313",
-      "checked_at": "2026-11-07",
-      "note": "UKRI funded period and UK award amount; fieldwork timing may differ."
+      "checked_at": "2026-12-29",
+      "note": "£432,116 from NERC plus US$589,945 from NSF at US$1.36 per pound, rounded to the nearest pound. Separate facility support excluded. The joint project period spans both awards.",
+      "sources": [
+        "https://gtr.ukri.org/projects?ref=UKRI4313",
+        "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2629341"
+      ]
     },
     {
       "claim": "Professor of Atmospheric Physics",
@@ -48,10 +51,11 @@
       "source": "https://environment.leeds.ac.uk/dir-record/research-projects/2198/dooc-drone-observation-of-clouds-and-their-role-in-weather-and-climate"
     },
     {
-      "claim": "NCAS Atmospheric Stars Awards in 2023 and 2024",
+      "claim": "NCAS Atmospheric Stars Awards in 2024 and 2026",
       "status": "completed",
       "source": "https://ncas.ac.uk/for-staff/atmospheric-stars-awards/",
-      "note": "The 2024 individual award citation remains author-provided; the winners page establishes the two years."
+      "note": "Individual award in 2024 and GAMB2LE team award in 2026, confirmed by the team certificate.",
+      "checked_at": "2026-12-29"
     },
     {
       "claim": "Current professional name Lindsay Rhodes",
@@ -86,15 +90,19 @@
       "source": "Author-provided promotion CV, 19 December 2025, professional-role table"
     },
     {
-      "claim": "NERC-funded SnøTroll project leadership",
-      "status": "clarified",
-      "source": "Submitted Faraday application, 21 September 2026, physical pages 8 and 11, collaborators and current roles",
-      "note": "Exact grant amount, period and formal award-role designation remain unconfirmed, so no monetary award row was invented."
+      "claim": "Original PI of NSF 1303864 at Colorado, original award US$1,280,351",
+      "status": "confirmed",
+      "sources": [
+        "https://geo-summit.org/summit-station/research-projects/high-resolution-active-remote-sensing-cloud-microphysics-summit-greenland-polarized-raman-lidar",
+        "https://www.colorado.edu/spaceweather/sites/default/files/attached-files/thayer_cv.pdf#page=35"
+      ],
+      "note": "Original award value and PI role precede transfer to Jeffrey Thayer and the subsequent reduction in obligated funding.",
+      "checked_at": "2026-12-29"
     }
   ],
   "audit_limits": [
     "Grant periods describe current funder/project records where independently verified; a local subaward period may differ.",
-    "Funding values retain the existing author-provided budget basis pending reconciliation: WOEST CV £1.875m versus GtR funded £1,506,127; BioDAR CV £798k versus GtR funded £607,143; AVOCET CV £1.7m versus official project budget €1.922m. These differences are not asserted to be errors or personal funding totals.",
+    "WOEST and BioDAR use funder award values. AVOCET participation is in kind. Project totals do not represent personal funding.",
     "Clare Ballantyne and Emily Smeaton remain 2026--, supervisor; first-day/onboarding evidence supports the names and year, but primary/secondary status was not established.",
     "Global Biosphere Sensing remains 2023--2024 because the explicit dated source table is more precise than a later present-tense narrative.",
     "Current responsibility for Arctic Polarised Raman Lidar and FAAM user advisory roles needs confirmation before adding an open-ended historic role.",

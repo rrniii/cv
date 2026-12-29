@@ -32,9 +32,7 @@ from the publisher record and the Greenland melt EarthArXiv preprint; full
 author lists are retained. Antarctic Science editorial-board service begins in November 2026.
 Dataset dates follow the linked catalogue's canonical citation year when it
 differs from the date the data first appeared online. VolcanEESM version 2.0
-is explicitly an unpublished catalogue preview. Funding amounts retain the
-author-provided figures pending reconciliation with funder-awarded values;
-no aggregate of personal funding is calculated.
+is explicitly an unpublished catalogue preview. WOEST and BioDAR use funder award values. SnøTroll combines the two awards at the proposal exchange rate. The Summit Raman lidar entry records the original NSF award before the change of principal investigator. No aggregate of personal funding is calculated.
 
 ## Edit the content
 
