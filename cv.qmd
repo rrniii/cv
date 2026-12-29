@@ -23,12 +23,14 @@ format:
 
 ```{=latex}
 \clearpage
+\begingroup
+\linespread{1.12}\selectfont
 ```
 
 {{< include sections/selected_impacts.md >}}
 
 ```{=latex}
-\clearpage
+\endgroup
 ```
 
 {{< include generated/md/publications_full_cv.md >}}
