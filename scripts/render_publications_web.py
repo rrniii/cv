@@ -160,7 +160,7 @@ def normalize_name(name: str) -> str:
     return name.strip()
 
 
-def format_author_name(name: str) -> str:
+def format_author_name(name: str, *, family_first: bool = False) -> str:
     name = strip_tex_wrappers(name).strip()
     suffix = ""
     if "," in name:
@@ -191,7 +191,16 @@ def format_author_name(name: str) -> str:
             else:
                 given = value
     initials = [part[0].upper() + "." for part in re.findall(r"[A-Za-zÀ-ÿ]+", given)]
-    formatted = " ".join(initials + [family] + ([suffix] if suffix else []))
+    if family_first:
+        # Match biblatex's family-given order, retaining hyphenated initials.
+        given_initials = " ".join(
+            "-".join(part[0].upper() + "." for part in word.split("-"))
+            for word in re.findall(r"[^\W\d_]+(?:\.?-[^\W\d_]+)*", given)
+        )
+        surname = f"{family} {suffix}" if suffix else family
+        formatted = f"{surname}, {given_initials}" if given_initials else surname
+    else:
+        formatted = " ".join(initials + [family] + ([suffix] if suffix else []))
 
     normalized_family = re.sub(r"[^a-z]", "", family.lower())
     if normalized_family == "neely" and initials and initials[0] == "R.":
@@ -209,8 +218,11 @@ def join_authors(authors: list[str]) -> str:
     return ", ".join(authors[:-1]) + f", and {authors[-1]}"
 
 
-def format_authors(value: str) -> str:
-    authors = [format_author_name(part) for part in value.split(" and ") if part.strip()]
+def format_authors(value: str, *, family_first: bool = False) -> str:
+    authors = [
+        format_author_name(part, family_first=family_first)
+        for part in value.split(" and ") if part.strip()
+    ]
     return join_authors([author for author in authors if author])
 
 
@@ -255,13 +267,14 @@ def sort_key(entry: BibEntry) -> tuple[int, int, str]:
     return (year, month, entry.fields.get("title", "").lower())
 
 
-def format_publication(entry: BibEntry, submitted: bool) -> str:
+def format_publication(entry: BibEntry, submitted: bool, *, family_first: bool = False) -> str:
     fields = entry.fields
     pieces: list[str] = []
 
     authors = fields.get("author")
     if authors:
-        pieces.append(f"{format_authors(authors)}.")
+        names = format_authors(authors, family_first=family_first)
+        pieces.append(names if names.rstrip("*").endswith(".") else names + ".")
 
     title = fields.get("title")
     if title:
@@ -313,9 +326,11 @@ def format_publication(entry: BibEntry, submitted: bool) -> str:
     return " ".join(pieces)
 
 
-def render_section(title: str, entries: list[BibEntry], submitted: bool) -> str:
+def render_section(
+    title: str, entries: list[BibEntry], submitted: bool, *, family_first: bool = False
+) -> str:
     items = "\n".join(
-        f"1. {format_publication(entry, submitted=submitted)}"
+        f"1. {format_publication(entry, submitted=submitted, family_first=family_first)}"
         for entry in sorted(entries, key=sort_key, reverse=True)
     )
     return f"### {title}\n\n{items}"
@@ -466,13 +481,16 @@ def main() -> int:
     _, published_entries = parse_bib(PUB_DIR / "published.bib")
     stats = load_stats()
 
-    body = [
-        "## Publications",
-        metrics_line(stats),
-        render_section("Preprints", submitted_entries, submitted=True),
-        render_section("Peer Reviewed Articles", published_entries, submitted=False),
-    ]
-    OUT_PATH.write_text("\n\n".join(part for part in body if part) + "\n", encoding="utf-8")
+    # The standalone bibliography and short CVs retain their original style.
+    for path, family_first in ((OUT_PATH, False), (OUT_DIR / "publications_full_cv.md", True)):
+        body = [
+            "<!--\ntex: input:publications/publications_full_cv\n-->" if family_first else "",
+            "## Publications",
+            metrics_line(stats),
+            render_section("Preprints", submitted_entries, submitted=True, family_first=family_first),
+            render_section("Peer Reviewed Articles", published_entries, submitted=False, family_first=family_first),
+        ]
+        path.write_text("\n\n".join(part for part in body if part) + "\n", encoding="utf-8")
     write_split_publication_sections(published_entries, submitted_entries, stats)
 
     all_entries = published_entries + submitted_entries

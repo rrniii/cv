@@ -12,7 +12,7 @@ format:
 {{< include sections/appointments.md >}}
 {{< include sections/education.md >}}
 {{< include sections/research_interests.md >}}
-{{< include sections/research_highlights.md >}}
+{{< include sections/research_leadership.md >}}
 {{< include sections/research_contributions.md >}}
 {{< include sections/research_culture.md >}}
 {{< include sections/awards.md >}}
@@ -25,7 +25,13 @@ format:
 \clearpage
 ```
 
-{{< include generated/md/publications.md >}}
+{{< include sections/selected_impacts.md >}}
+
+```{=latex}
+\clearpage
+```
+
+{{< include generated/md/publications_full_cv.md >}}
 {{< include sections/other_outputs.md >}}
 {{< include sections/datasets.md >}}
 {{< include sections/conference_talks.md >}}

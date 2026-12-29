@@ -1,0 +1,7 @@
+% Limit surname-first author lists to the full CV, including preprints.
+\begingroup
+\DeclareNameAlias{default}{family-given}
+\DeclareNameAlias{author}{family-given}
+\toggletrue{blx@useprefix}% Keep particles such as "von" with the surname.
+\input{publications/publications}
+\endgroup
