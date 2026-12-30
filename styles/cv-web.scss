@@ -478,6 +478,15 @@ body > #TOC a.active {
   padding-left: 1.4rem;
 }
 
+.publications-section ol {
+  list-style-position: outside;
+  padding-inline-start: 2em;
+}
+
+.publications-section li::marker {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
 .section-content .cv-entry-list {
   padding-left: 0;
   list-style: none;
@@ -905,10 +914,6 @@ body > #TOC a.active {
 
   .section-content {
     padding: 0.08in 0 0;
-  }
-
-  .publications-section ol {
-    padding-left: 1.1rem;
   }
 
   a,

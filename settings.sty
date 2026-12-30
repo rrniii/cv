@@ -105,8 +105,9 @@
 
 % Print the labelnumber as the total number of entries in the
 % current refsection, minus the actual labelnumber, plus one
-% \DeclareFieldFormat{labelnumberwidth}{\makebox[2.5em][c]{#1\adddot}}%
-\DeclareFieldFormat{labelnumberwidth}{\hspace{1em}#1\adddot}
+% Use the same label width when measuring and printing reverse-numbered entries.
+% Wrapped lines then align with the first author even with two-digit labels.
+\DeclareFieldFormat{labelnumberwidth}{\makebox[1.73em][r]{#1\adddot}}
 \DeclareFieldFormat{labelnumber}{\mkbibdesc{#1}}    
 \newrobustcmd*{\mkbibdesc}[1]{%
   \number\numexpr\csuse{entrycount:\therefsection}+1-#1\relax}

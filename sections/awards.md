@@ -5,7 +5,7 @@ tex: generated/tex/awards
 
 ## Awards and Distinctions
 
-- 2026 | **NCAS Atmospheric Stars Award**, GAMB2LE team, for building a solar-powered, remotely operated observatory to study climate tipping points.
+- 2026 | **NCAS Atmospheric Stars Award**, GAMB²LE team, for building a solar-powered, remotely operated observatory to study climate tipping points.
 - 2024 | **NCAS Atmospheric Star Award** for scientific rigour, innovative problem-solving, mentorship and positive fieldwork leadership.
 - 2021 | **Royal Academy of Engineering Frontiers**, selected participant in the symposium on engineering and the biodiversity crisis.
 - 2016 | **Inaugural Leeds Crucible cohort**, interdisciplinary research and leadership development.

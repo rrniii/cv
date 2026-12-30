@@ -7,8 +7,8 @@ tex: generated/tex/grants/awarded
 
 ### Principal, Co-Principal and UK Principal Investigator awards
 
-- 2026 -- 2028 | £865,899 | **SnøTroll: A Norwegian, American and British Contribution to Antarctica InSync**. Project PI. Combined awards of £432,116 from NERC and US\$589,945 from NSF. US PI Von Walden.
-- 2025 -- 2027 | £2.7m | **GAMB2LE: Greenland Automated Mass Balance and Boundary Layer Experiment** (ARIA); Co-PI.
+- 2026 -- 2028 | £865,899 | **SnøTroll: A Norwegian, American and British Contribution to Antarctica InSync**. Project and UK PI. Combined awards of £432,116 from NERC and US\$589,945 from NSF.
+- 2025 -- 2027 | £2.7m | **GAMB²LE: Greenland Automated Mass Balance and Boundary Layer Experiment** (ARIA); Co-PI.
 - 2024 -- 2028 | £750k | **Next-Generation Cloud Radar for the UK Community** (NERC capital award); PI.
 - 2023 -- 2027 | £1,506,127 | **WOEST: Observing the Evolving Structures of Turbulence** (NERC); programme PI.
 - 2023 | £50k | **Integration of NCAS X-band radar** (Environment Agency partnership); PI.
@@ -25,13 +25,13 @@ tex: generated/tex/grants/awarded
 - 2016 -- 2020 | £88k | **Evaluation of radar hydrometeor classification** (NERC Industrial CASE studentship); PI.
 - 2015 -- 2016 | £80k | **Radar Applications in Northern Scotland** (SEPA contract); PI.
 - 2015 | £10k | **ESA Wind Lidar Greenland Inter-comparison** (ESA); PI.
-- 2013 | US\$1,280,351 | **High Resolution, Active Remote Sensing of Cloud Microphysics at Summit, Greenland with Polarized Raman Lidar** ([NSF 1303864](https://geo-summit.org/summit-station/research-projects/high-resolution-active-remote-sensing-cloud-microphysics-summit-greenland-polarized-raman-lidar)). Original award as PI. Jeffrey Thayer took over as PI on my move to Leeds.
+- 2013 | US\$1,280,351 | **High Resolution, Active Remote Sensing of Cloud Microphysics at Summit, Greenland with Polarized Raman Lidar** ([NSF 1303864](https://geo-summit.org/summit-station/research-projects/high-resolution-active-remote-sensing-cloud-microphysics-summit-greenland-polarized-raman-lidar)).
 
 ### Collaborative programmes
 
 - 2025 -- 2029 | £2.3m | **DOOC: Drone Observation Of Clouds and their role in weather and climate** (UKRI); Co-Investigator.
 - 2025 -- 2028 | £6.1m | **REFLECT: A Responsible Innovation Framework for Assessing Novel Spray Technology Research to Examine Local Albedo Changes from Marine Brightening and Its Multi-Scale Impacts** (ARIA); Co-Investigator.
-- 2025 -- 2028 | £1.7m; time and data contributed in kind | **AVOCET: Migratory Avifauna and Offshore Wind Farms: Improving the Assessment of Collision Risks Using Observations from Weather Radars** (France Energies Marines); Co-Investigator and WP2 contributor.
+- 2025 -- 2028 | [€1.922m](https://www.france-energies-marines.org/projet-retd/avocet/) (project total) | **AVOCET: Migratory Avifauna and Offshore Wind Farms: Improving the Assessment of Collision Risks Using Observations from Weather Radars** (France Energies Marines); Co-Investigator and WP2 contributor.
 - 2024 -- 2027 | £805k | **COBALT: Contrail Observations and Lifecycle Tracking** (NERC); Co-Investigator.
 - 2022 -- 2027 | £11.8m | **TONe: Troll Observing Network** (Research Council of Norway); international collaborator for the Integrated Cloud Observatory.
 - 2021 -- 2025 | £2.3m | **DRUID: Drivers and Repercussions of UK Insect Declines** (NERC); Co-Investigator.
