@@ -15,5 +15,6 @@ tex: generated/tex/awards
 - 2011 | **WCRP Open Science Meeting Outstanding Student Presentation**.
 - 2010 | **NOAA Office of Atmospheric Research Outstanding Scientific Paper Award**.
 - 2010 | **AGU Outstanding Student Paper Award** for initial CAPABL results at Summit, Greenland.
-- 2008 | **NOAA ESRL--CIRES Graduate Research Fellowship**.
+- 2008 | **NOAA ESRL--CIRES Graduate Research Fellowship**, inaugural recipient.
+- 2007 -- 2008 | **NOAA Ernest F. Hollings Undergraduate Scholarship**, North Carolina State University.
 - 2005 -- 2008 | **Park Scholarship**, North Carolina State University. Merit scholarship for undergraduate study and leadership development.

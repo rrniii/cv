@@ -11,4 +11,4 @@ tex: generated/tex/grants/active
 - 2025 -- 2028 | [€1.922m](https://www.france-energies-marines.org/projet-retd/avocet/) (project total) | **AVOCET** (France Energies Marines); Co-Investigator and WP2 contributor.
 - 2024 -- 2028 | £750k | **Next-Generation Cloud Radar for the UK Community** (NERC capital award); PI.
 - 2023 -- 2027 | £1,506,127 | **WOEST** (NERC); programme PI.
-- 2022 -- 2027 | £11.8m; participation in kind | **TONe: Troll Observing Network** (Research Council of Norway); international collaborator for the Integrated Cloud Observatory.
+- 2022 -- 2027 | £11.8m | **TONe: Troll Observing Network** (Research Council of Norway); international collaborator for the Integrated Cloud Observatory.

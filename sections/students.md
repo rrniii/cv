@@ -7,7 +7,7 @@ tex: generated/tex/students
 
 ### Undergraduate and Master's Research
 
-- 2025 | **Advik Eswaran, Princeton undergraduate intern.** Principal investigator for Eswaran's summer project at Leeds and NCAS. He used scanning radar to reconstruct snowfall around Troll Station, Antarctica, and identified where ground measurements were needed to test the reconstruction.
+- 2025 | **Advik Eswaran, Princeton undergraduate intern.** Principal investigator for Eswaran's summer project at Leeds and NCAS. Eswaran used scanning radar to map snowfall around Troll Station, Antarctica. The team used his maps to choose sites for ground measurements.
 -  | **Jonathan Coney, MRes dissertation.** Supervised Coney's [study of UK home weather stations](https://doi.org/10.1002/met.2075). He found that quality checks reduced but did not eliminate a warm bias in temperature measurements.
 
 ### Doctoral Supervision
