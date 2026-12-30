@@ -8,7 +8,7 @@ format:
     toc: true
 ---
 
-{{< include sections/profile.md >}}
+{{< include sections/profile_full.md >}}
 {{< include sections/appointments.md >}}
 {{< include sections/education.md >}}
 {{< include sections/research_interests.md >}}
