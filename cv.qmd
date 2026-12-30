@@ -34,17 +34,18 @@ format:
 {{< include generated/md/publications_full_cv.md >}}
 {{< include sections/other_outputs.md >}}
 {{< include sections/datasets.md >}}
+
+```{=latex}
+% Balance the final presentations and service sections, keeping outreach with them.
+\begingroup
+\linespread{0.96}\selectfont
+\renewcommand{\arraystretch}{1.10}
+\setlength{\rubricafterspace}{-7pt}
+```
+
 {{< include sections/conference_talks.md >}}
 {{< include sections/seminar_talks.md >}}
 {{< include sections/contributed_talks.md >}}
-
-```{=latex}
-% Keep the closing service and outreach sections together.
-\begingroup
-\renewcommand{\arraystretch}{1.15}
-\setlength{\rubricafterspace}{-6pt}
-```
-
 {{< include sections/service_academic.md >}}
 {{< include sections/service_professional.md >}}
 {{< include sections/memberships.md >}}
